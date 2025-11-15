@@ -1,0 +1,219 @@
+/* Paleta de Colores:
+   - Primario: Azul eléctrico (#007BFF) — confianza y acción
+   - Secundario: Verde (#28A745) — éxito y compra
+   - Fondo: Blanco (#FFFFFF) — limpieza y claridad
+   - Texto: Gris oscuro (#343A40) — legibilidad
+*/
+
+body {
+    font-family: 'Open Sans', sans-serif; /* Tipografía definida */
+    color: #343A40; /* Gris oscuro para el texto */
+    background-color: #f8f9fa; /* Un blanco roto suave para el fondo general */
+}
+
+/* Navbar */
+.navbar-dark.bg-primary {
+    background-color: #007BFF !important; /* Azul eléctrico para la navbar */
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-brand .fa-shopping-cart {
+    color: #fff; /* Ícono de carrito blanco en la navbar */
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.7)), url('https://source.unsplash.com/random/1600x600/?shopping,ecommerce') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+}
+
+.hero-section .btn-success {
+    background-color: #28A745; /* Verde para el botón de acción principal */
+    border-color: #28A745;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.hero-section .btn-success:hover {
+    background-color: #218838; /* Verde más oscuro al pasar el ratón */
+    border-color: #1e7e34;
+}
+
+/* Product Cards */
+.card {
+    border-radius: 0.75rem; /* Bordes redondeados */
+    border: none; /* Eliminar borde por defecto de Bootstrap */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05); /* Sombra suave */
+    transition: transform 0.2s ease-in-out; /* Animación al pasar el ratón */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efecto de "levantar" al pasar el ratón */
+}
+
+.card-img-top {
+    height: 200px; /* Altura fija para las imágenes */
+    object-fit: contain; /* Ajustar la imagen dentro del contenedor sin recortar */
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #343A40;
+    height: 3rem; /* Altura fija para títulos para evitar saltos */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-text.description {
+    font-size: 0.9rem;
+    color: #6c757d;
+    height: 4.5rem; /* Altura fija para descripción */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-text.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #007BFF; /* Azul eléctrico para precios */
+    margin-top: auto; /* Empujar el precio y botón al final de la card */
+}
+
+/* Product Detail Modal */
+#productDetailModal .modal-body img {
+    max-height: 300px;
+    object-fit: contain;
+}
+
+#productDetailModal .modal-title {
+    color: #007BFF;
+}
+
+#productDetailModal #add-to-cart-btn {
+    background-color: #28A745;
+    border-color: #28A745;
+    transition: background-color 0.3s ease;
+}
+
+#productDetailModal #add-to-cart-btn:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Cart Modal */
+#cartModal .modal-title {
+    color: #007BFF;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-right: 15px;
+    border-radius: 0.25rem;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h6 {
+    margin-bottom: 0;
+    color: #343A40;
+}
+
+.cart-item-details small {
+    color: #6c757d;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+}
+
+.cart-item-actions .form-control {
+    width: 60px;
+    margin: 0 10px;
+    text-align: center;
+}
+
+.cart-item-actions .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.cart-item-actions .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+#cart-total {
+    font-weight: bold;
+    color: #28A745; /* Verde para el total */
+}
+
+#checkout-btn {
+    background-color: #007BFF;
+    border-color: #007BFF;
+    transition: background-color 0.3s ease;
+}
+
+#checkout-btn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Payment Modal */
+#paymentModal .modal-title {
+    color: #007BFF;
+}
+
+#payment-form .btn-success {
+    background-color: #28A745;
+    border-color: #28A745;
+    transition: background-color 0.3s ease;
+}
+
+#payment-form .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Placeholders para carga */
+.placeholder-glow .placeholder {
+    background-color: #e9ecef;
+}
+
+/* Footer */
+footer {
+    background-color: #343A40 !important; /* Gris oscuro para el footer */
+}
